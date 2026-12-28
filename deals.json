@@ -1,0 +1,2679 @@
+{
+ "generatedAt": "2026-12-28T19:34:03.064Z",
+ "preset": "toronto",
+ "timeZone": "America/Toronto",
+ "stats": {
+  "venuesConsidered": 361,
+  "venuesCrawled": 320,
+  "venuesWithDeals": 16,
+  "deals": 51,
+  "dealsWithImages": 18,
+  "dealsBelowConfidence": 33,
+  "pagesFetched": 685,
+  "pagesDisallowed": 39,
+  "socialsFound": 603,
+  "socialsCrawled": 14,
+  "modelCalls": 269,
+  "errors": 5
+ },
+ "venues": {
+  "node/130168189": {
+   "name": "Free Times Cafe",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/freetimescafe",
+    "instagram": "https://www.instagram.com/freetimescafeofficial/"
+   }
+  },
+  "node/176544089": {
+   "name": "Tim Hortons",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/TimHortons/",
+    "facebook": "http://facebook.com/TimHortons/",
+    "x": "https://twitter.com/timhortons/"
+   }
+  },
+  "node/249295975": {
+   "name": "Drom Taberna",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/dromtaberna",
+    "instagram": "https://www.instagram.com/ngcamillee/"
+   }
+  },
+  "node/281660371": {
+   "name": "The Rex Jazz & Blues Bar",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/p/CloZkZqIW1m/",
+    "facebook": "http://www.facebook.com/therextoronto",
+    "x": "http://www.twitter.com/therextoronto"
+   }
+  },
+  "node/281671474": {
+   "name": "Gyubee Japanese Grill",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/gyubeejapanesegrill/",
+    "instagram": "https://www.instagram.com/gyubeejapanesegrill/"
+   }
+  },
+  "node/281671513": {
+   "name": "Hemispheres Restaurant Bistro",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/DoubleTreeTorontoDowntown/",
+    "instagram": "https://www.instagram.com/doubletreetoronto/"
+   }
+  },
+  "node/343270097": {
+   "name": "nutbar",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/p/DUvdpMGAAaA/",
+    "facebook": "https://www.facebook.com/nutbar.co"
+   }
+  },
+  "node/368384751": {
+   "name": "Grossman's Tavern",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/GrossmansTavern/",
+    "instagram": "https://www.instagram.com/grossmanstavern/"
+   }
+  },
+  "node/401522103": {
+   "name": "Peter Pan Bistro",
+   "deals": [],
+   "socials": {
+    "instagram": "http://www.instagram.com/peterpanbistro",
+    "facebook": "https://www.facebook.com/PeterPanBistro/"
+   }
+  },
+  "node/419486946": {
+   "name": "St. Louis Bar & Grill",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/stlouisbarandgrill",
+    "x": "https://x.com/stlouiswings",
+    "instagram": "https://www.instagram.com/stlouiswings"
+   }
+  },
+  "node/491800149": {
+   "name": "The Rec Room",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/therecroomca",
+    "facebook": "https://www.facebook.com/TheRecRoomCA/",
+    "x": "https://x.com/therecroomca"
+   }
+  },
+  "node/524139269": {
+   "name": "The Chestnut Tree",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/uoft_food/"
+   }
+  },
+  "node/534354088": {
+   "name": "Moonbean",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/Moonbean-Coffee-Company-161737653848824/",
+    "instagram": "https://www.instagram.com/moonbean_coffee/"
+   }
+  },
+  "node/547496827": {
+   "name": "Bready",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/breadycafe",
+    "facebook": "https://www.facebook.com/p/Bready-Cafe-61578255149987/"
+   }
+  },
+  "node/547531041": {
+   "name": "Cafe Landwer",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/cafelandwercanada/",
+    "facebook": "https://www.facebook.com/CafeLandwerTO"
+   }
+  },
+  "node/575209692": {
+   "name": "Tim Hortons",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/TimHortons/",
+    "facebook": "http://facebook.com/TimHortons/",
+    "x": "https://twitter.com/timhortons/"
+   }
+  },
+  "node/618138105": {
+   "name": "The Ballroom",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/theballroombowl/",
+    "facebook": "https://www.facebook.com/TheBallroomBowl"
+   }
+  },
+  "node/766939604": {
+   "name": "Pancho y Emiliano",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/panchoyemiliano/",
+    "facebook": "https://www.facebook.com/PanchoyEmiliano"
+   }
+  },
+  "node/768964668": {
+   "name": "Rock 'N' Horse Saloon",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/rocknhorseto/",
+    "facebook": "https://www.facebook.com/RocknHorseTO/photos/",
+    "x": "https://twitter.com/RocknHorseTO"
+   }
+  },
+  "node/768965093": {
+   "name": "Melrose on Adelaide",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/melrose.on.adelaide",
+    "instagram": "https://www.instagram.com/melrose.on.adelaide/"
+   }
+  },
+  "node/773492768": {
+   "name": "Estiatorio Volos",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/volos.ca"
+   }
+  },
+  "node/778772927": {
+   "name": "Little Anthony's",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/LittleAnthonys",
+    "instagram": "https://www.instagram.com/littleanthonys.ca/"
+   }
+  },
+  "node/803223221": {
+   "name": "Smoque N' Bones",
+   "deals": [
+    {
+     "title": "$6 Premium Beers special",
+     "priceText": "$6 Premium Beers",
+     "description": "Available 3-6p.m. Daily! $10 BBQ Bites, $10-14 Signature Cocktails, $8 Red/White Wines, $6 Premium Beers",
+     "category": "both",
+     "finePrint": null,
+     "confidence": 0.67,
+     "imageUrl": "https://images.squarespace-cdn.com/content/v1/66b7ebc912c6e709638589ca/2fba3a60-e178-41f8-a7df-fd6ba6960a41/smoquenbones+patio.jpeg",
+     "sourceUrl": "https://www.smoquenbones.com/",
+     "windows": [
+      {
+       "day": 0,
+       "start": 900,
+       "end": 1080
+      },
+      {
+       "day": 1,
+       "start": 900,
+       "end": 1080
+      },
+      {
+       "day": 2,
+       "start": 900,
+       "end": 1080
+      },
+      {
+       "day": 3,
+       "start": 900,
+       "end": 1080
+      },
+      {
+       "day": 4,
+       "start": 900,
+       "end": 1080
+      },
+      {
+       "day": 5,
+       "start": 900,
+       "end": 1080
+      },
+      {
+       "day": 6,
+       "start": 900,
+       "end": 1080
+      }
+     ]
+    },
+    {
+     "title": "$6 Premium Beers special",
+     "priceText": "$6 Premium Beers",
+     "description": "Available Wed-Sun 4-6p.m.! $10 BBQ Bites, $10-14 Signature Cocktails, $8 Red/White Wines, $6 Premium Beers",
+     "category": "both",
+     "finePrint": null,
+     "confidence": 0.67,
+     "imageUrl": "https://images.squarespace-cdn.com/content/v1/66b7ebc912c6e709638589ca/6a04435c-6d0f-4d78-aeb0-b546d0a6ae0f/BBQ+Toronto-queen+street+west.jpg",
+     "sourceUrl": "https://www.smoquenbones.com/",
+     "windows": [
+      {
+       "day": 0,
+       "start": 960,
+       "end": 1080
+      },
+      {
+       "day": 3,
+       "start": 960,
+       "end": 1080
+      },
+      {
+       "day": 4,
+       "start": 960,
+       "end": 1080
+      },
+      {
+       "day": 5,
+       "start": 960,
+       "end": 1080
+      },
+      {
+       "day": 6,
+       "start": 960,
+       "end": 1080
+      }
+     ]
+    }
+   ],
+   "socials": {
+    "instagram": "https://www.instagram.com/smoquenbones/",
+    "facebook": "https://www.facebook.com/smoquenbones/"
+   }
+  },
+  "node/803224029": {
+   "name": "La Palma",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/lapalmato/"
+   }
+  },
+  "node/871409272": {
+   "name": "O&B Canteen",
+   "deals": [
+    {
+     "title": "Happy Hour",
+     "priceText": null,
+     "description": "Join us Mon–Sat, 2–5pm & Sun, 2–3:30pm for a happy hour that is easy on the wallet but heavy on the atmosphere.",
+     "category": "both",
+     "finePrint": null,
+     "confidence": 0.87,
+     "imageUrl": "https://cdn.oliverbonacininetwork.com/uploads/sites/21/2025/12/Chicken-Parm-Pasta-Bake_DSC7581.jpg",
+     "sourceUrl": "https://www.obcanteen.com/",
+     "windows": [
+      {
+       "day": 0,
+       "start": 840,
+       "end": 1020
+      },
+      {
+       "day": 1,
+       "start": 840,
+       "end": 1020
+      },
+      {
+       "day": 2,
+       "start": 840,
+       "end": 1020
+      },
+      {
+       "day": 3,
+       "start": 840,
+       "end": 1020
+      },
+      {
+       "day": 4,
+       "start": 840,
+       "end": 1020
+      },
+      {
+       "day": 5,
+       "start": 840,
+       "end": 1020
+      },
+      {
+       "day": 6,
+       "start": 840,
+       "end": 1020
+      },
+      {
+       "day": 0,
+       "start": 840,
+       "end": 930
+      },
+      {
+       "day": 1,
+       "start": 840,
+       "end": 930
+      },
+      {
+       "day": 2,
+       "start": 840,
+       "end": 930
+      },
+      {
+       "day": 3,
+       "start": 840,
+       "end": 930
+      },
+      {
+       "day": 4,
+       "start": 840,
+       "end": 930
+      },
+      {
+       "day": 5,
+       "start": 840,
+       "end": 930
+      },
+      {
+       "day": 6,
+       "start": 840,
+       "end": 930
+      }
+     ]
+    }
+   ],
+   "socials": {
+    "instagram": "https://www.instagram.com/OBCanteen/",
+    "facebook": "https://www.facebook.com/OBCanteen/"
+   }
+  },
+  "node/903704149": {
+   "name": "Beast Pizza",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/beast",
+    "instagram": "https://www.instagram.com/beast_pizza_to"
+   }
+  },
+  "node/1141334997": {
+   "name": "Town Crier Pub The Halfway Beer House",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/towncrierpub_to/"
+   }
+  },
+  "node/1141341801": {
+   "name": "Hey Lucy's Wood Oven Pizza",
+   "deals": [
+    {
+     "title": "half price special",
+     "priceText": "half price",
+     "description": "Every day, 9pm to close, half price",
+     "category": "both",
+     "finePrint": null,
+     "confidence": 0.47,
+     "imageUrl": "https://heylucy.ca/wp-content/uploads/2021/06/mobile_pizza.jpg",
+     "sourceUrl": "https://heylucy.ca/",
+     "windows": [
+      {
+       "day": 0,
+       "start": 1260,
+       "end": 1560
+      },
+      {
+       "day": 1,
+       "start": 1260,
+       "end": 1560
+      },
+      {
+       "day": 2,
+       "start": 1260,
+       "end": 1560
+      },
+      {
+       "day": 3,
+       "start": 1260,
+       "end": 1560
+      },
+      {
+       "day": 4,
+       "start": 1260,
+       "end": 1560
+      },
+      {
+       "day": 5,
+       "start": 1260,
+       "end": 1560
+      },
+      {
+       "day": 6,
+       "start": 1260,
+       "end": 1560
+      }
+     ]
+    }
+   ],
+   "socials": {
+    "instagram": "https://www.instagram.com/heylucys/",
+    "facebook": "https://www.facebook.com/HeyLucyCafe/",
+    "x": "https://twitter.com/heylucycafe"
+   }
+  },
+  "node/1282257500": {
+   "name": "Nene Chicken",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/nenechickenontario/"
+   }
+  },
+  "node/1409153706": {
+   "name": "Cha Miao²",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/WHC.CA",
+    "x": "https://twitter.com/webhostcanada",
+    "instagram": "https://www.instagram.com/whc.ca"
+   }
+  },
+  "node/1409160339": {
+   "name": "Mom's Pan Fried Bun",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/p/Momspanfriedbun-100093687141402/",
+    "instagram": "https://www.instagram.com/momspanfriedbun/"
+   }
+  },
+  "node/1409165810": {
+   "name": "VegeDelight Restaurant",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/VegeDelight-Restaurant-%E6%B3%A2%E7%BE%85%E8%9C%9C%E9%A4%8A%E7%94%9F%E7%B4%A0%E9%BD%8B-102552621973818"
+   }
+  },
+  "node/1409170011": {
+   "name": "Evergreen Thai Restaurant",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/Evergreen.Thai.Restaurant",
+    "instagram": "https://www.instagram.com/evergreen.thai"
+   }
+  },
+  "node/1443601460": {
+   "name": "Ravi Soup",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/ravisoups",
+    "facebook": "https://www.facebook.com/RaviSoups/"
+   }
+  },
+  "node/1567375470": {
+   "name": "Bar Wellington",
+   "deals": [
+    {
+     "title": "50% off special",
+     "priceText": "50% off",
+     "description": "50% off our ENTIRE MENU Monday-Thursday from 3pm-5pm.",
+     "category": "both",
+     "finePrint": null,
+     "confidence": 0.67,
+     "imageUrl": "https://barwellington.ca/media/1/480.webp",
+     "sourceUrl": "https://barwellington.ca/",
+     "windows": [
+      {
+       "day": 1,
+       "start": 900,
+       "end": 1020
+      },
+      {
+       "day": 2,
+       "start": 900,
+       "end": 1020
+      },
+      {
+       "day": 3,
+       "start": 900,
+       "end": 1020
+      },
+      {
+       "day": 4,
+       "start": 900,
+       "end": 1020
+      }
+     ]
+    }
+   ],
+   "socials": {
+    "facebook": "https://www.facebook.com/profile.php",
+    "instagram": "https://www.instagram.com/barwellington"
+   }
+  },
+  "node/1654623920": {
+   "name": "Le Gourmand",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/LeGourmandCafe/",
+    "instagram": "https://www.instagram.com/legourmand/",
+    "x": "https://x.com/legourmandto"
+   }
+  },
+  "node/1723263959": {
+   "name": "Ema-Tei Authentic Japanese Food",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/munirobata/",
+    "facebook": "https://www.facebook.com/munirobatarestaurant"
+   }
+  },
+  "node/2211169761": {
+   "name": "Village Idiot Pub",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/villageidiot_to/"
+   }
+  },
+  "node/2554591558": {
+   "name": "Little Baba by Amal",
+   "deals": [],
+   "socials": {
+    "menu": "https://order.toasttab.com/online/little-baba-75-portland-street",
+    "instagram": "https://www.instagram.com/littlebaba.to/"
+   }
+  },
+  "node/2599859832": {
+   "name": "Earls",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/earlsrestaurant/",
+    "facebook": "https://www.facebook.com/earlsrestaurants/",
+    "x": "https://twitter.com/earlsrestaurant"
+   }
+  },
+  "node/2611092413": {
+   "name": "WVRST",
+   "deals": [],
+   "socials": {
+    "menu": "https://order.toasttab.com/online/wvrst-unionstation",
+    "instagram": "https://www.instagram.com/reel/Df0MmvOBA8P/"
+   }
+  },
+  "node/2669569548": {
+   "name": "SOMA chocolatemaker",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/somachocolatemaker/"
+   }
+  },
+  "node/2702019123": {
+   "name": "Burdock Brewery",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/burdockbrewery/",
+    "facebook": "https://www.facebook.com/BurdockBrewery/",
+    "x": "https://twitter.com/burdockbrewery",
+    "menu": "https://order.toasttab.com/egiftcards/burdock-brewery-bloor-1184-bloor-street-west"
+   }
+  },
+  "node/2702032886": {
+   "name": "Nadège Patisserie",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/nadegepatisserie/",
+    "instagram": "https://www.instagram.com/nadegetoronto/",
+    "x": "https://twitter.com/nadegetoronto"
+   }
+  },
+  "node/2721213089": {
+   "name": "Rosalinda",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/LazadaIndonesia",
+    "instagram": "https://www.instagram.com/lazada_id/",
+    "x": "https://twitter.com/LazadaID"
+   }
+  },
+  "node/2796393869": {
+   "name": "Ten Ren's Tea",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/tenrenstea/",
+    "instagram": "https://www.instagram.com/tenrenstea/"
+   }
+  },
+  "node/3119032737": {
+   "name": "Jimmy's Coffee",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/jimmys_coffee/"
+   }
+  },
+  "node/3368595238": {
+   "name": "Cheffry's Bistro",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/chefrysglobalkitchen/",
+    "facebook": "https://www.facebook.com/chefrysglobalkitchen"
+   }
+  },
+  "node/3370253300": {
+   "name": "Bar Hop",
+   "deals": [],
+   "socials": {
+    "instagram": "http://instagram.com/barhopbar",
+    "facebook": "http://www.facebook.com/barhopbar"
+   }
+  },
+  "node/3420803493": {
+   "name": "Yuzuki Fish Market",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/yuzukifish_to/"
+   }
+  },
+  "node/3587012517": {
+   "name": "Ruby Soho",
+   "deals": [],
+   "socials": {
+    "instagram": "http://www.instagram.com/rubysohobar"
+   }
+  },
+  "node/3790946157": {
+   "name": "BarChef",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/barchef/"
+   }
+  },
+  "node/3871214113": {
+   "name": "Vagabondo Restobar",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/vagabondorestobar",
+    "instagram": "https://www.instagram.com/vagabondorestobar/"
+   }
+  },
+  "node/4036638717": {
+   "name": "HotBlack Coffee",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/hotblack_coffee/",
+    "x": "https://twitter.com/hotblack_coffee"
+   }
+  },
+  "node/4194343981": {
+   "name": "The Fifth Grill & Terrace",
+   "deals": [],
+   "socials": {
+    "facebook": "https://facebook.com/BBQ-Digest-597378134271967",
+    "x": "https://x.com/bbq_digest"
+   }
+  },
+  "node/244884014": {
+   "name": "Harry's Charbroiled",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/harryscharbroiled",
+    "instagram": "https://www.instagram.com/harryscharbroiled"
+   }
+  },
+  "node/527025595": {
+   "name": "Sushi Momo",
+   "deals": [],
+   "socials": {
+    "instagram": "https://instagram.com/sushimomomtl",
+    "facebook": "https://www.facebook.com/sushimomomontreal/"
+   }
+  },
+  "node/579253710": {
+   "name": "Terrazza",
+   "deals": [],
+   "socials": {
+    "menu": "https://order.toasttab.com/egiftcards/terrazza-372-harbord-st",
+    "instagram": "http://instagram.com/terrazzato"
+   }
+  },
+  "node/803214077": {
+   "name": "Bar Libretto",
+   "deals": [
+    {
+     "title": "Happy Hour",
+     "priceText": null,
+     "description": "Happy hour : 4-6pm | Late night: 9pm-late",
+     "category": "both",
+     "finePrint": null,
+     "confidence": 0.75,
+     "imageUrl": "https://pizzerialibretto.agencydominion.net/uploads/2026/02/Housemade-Sausage_DSC3281-1200x630.jpg",
+     "sourceUrl": "https://www.pizzerialibretto.com/bar-libretto/",
+     "windows": [
+      {
+       "day": 0,
+       "start": 960,
+       "end": 1080
+      },
+      {
+       "day": 1,
+       "start": 960,
+       "end": 1080
+      },
+      {
+       "day": 2,
+       "start": 960,
+       "end": 1080
+      },
+      {
+       "day": 3,
+       "start": 960,
+       "end": 1080
+      },
+      {
+       "day": 4,
+       "start": 960,
+       "end": 1080
+      },
+      {
+       "day": 5,
+       "start": 960,
+       "end": 1080
+      },
+      {
+       "day": 6,
+       "start": 960,
+       "end": 1080
+      }
+     ]
+    }
+   ],
+   "socials": {
+    "instagram": "https://www.instagram.com/pizzerialibretto/",
+    "facebook": "https://www.facebook.com/PizzeriaLibretto",
+    "x": "https://www.twitter.com/pizzalibretto"
+   }
+  },
+  "node/2342827690": {
+   "name": "BellyBuster",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/soundscapesmusic",
+    "x": "https://twitter.com/soundscapesTO",
+    "instagram": "http://instagram.com/soundscapesto"
+   }
+  },
+  "node/2580208957": {
+   "name": "Pizzeria Badiali",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/pizzeriabadiali/",
+    "instagram": "https://www.instagram.com/pizzeriabadiali/"
+   }
+  },
+  "node/2603838231": {
+   "name": "Rhum Corner",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/rhumcorner/"
+   }
+  },
+  "node/3275353556": {
+   "name": "The Caledonian",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/CaledonianPub",
+    "instagram": "https://www.instagram.com/thecaledonian",
+    "x": "https://www.x.com/@CaledonianPub"
+   }
+  },
+  "node/4035832189": {
+   "name": "Get Well",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/getwellbar/"
+   }
+  },
+  "node/4192033189": {
+   "name": "Contrada",
+   "deals": [],
+   "socials": {
+    "x": "https://x.com/@GILASLOT88",
+    "instagram": "https://www.instagram.com/gilaslot88official/"
+   }
+  },
+  "node/4213257017": {
+   "name": "La Chingada",
+   "deals": [
+    {
+     "title": "Happy Hour",
+     "priceText": "$10",
+     "description": "$10 Happy Hour margaritas Daily 4–7 p.m. · Wednesdays until 10 p.m. · Dine in only",
+     "category": "both",
+     "finePrint": "Dine in only",
+     "confidence": 0.87,
+     "imageUrl": "https://lachingada.ca/media/la-chingada-dundas-west-share.jpg",
+     "sourceUrl": "https://lachingada.ca/",
+     "windows": [
+      {
+       "day": 0,
+       "start": 960,
+       "end": 1140
+      },
+      {
+       "day": 1,
+       "start": 960,
+       "end": 1140
+      },
+      {
+       "day": 2,
+       "start": 960,
+       "end": 1140
+      },
+      {
+       "day": 3,
+       "start": 960,
+       "end": 1140
+      },
+      {
+       "day": 4,
+       "start": 960,
+       "end": 1140
+      },
+      {
+       "day": 5,
+       "start": 960,
+       "end": 1140
+      },
+      {
+       "day": 6,
+       "start": 960,
+       "end": 1140
+      }
+     ]
+    }
+   ],
+   "socials": {
+    "instagram": "https://www.instagram.com/la_chingada/"
+   }
+  },
+  "node/4425187037": {
+   "name": "Local Public Eatery",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/localpubliceatery",
+    "facebook": "https://www.facebook.com/LOCALLibertyVil/"
+   }
+  },
+  "node/4538706285": {
+   "name": "The Dog & Bear Pub",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/thedogandbear/"
+   }
+  },
+  "node/4600965873": {
+   "name": "Oyster Boy",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/Oyster-Boy-Restaurant-114064535281453/",
+    "instagram": "https://www.instagram.com/oysterboytoronto/"
+   }
+  },
+  "node/4600975095": {
+   "name": "Le Swan",
+   "deals": [],
+   "socials": {
+    "instagram": "http://www.instagram.com/leswanfrenchdiner"
+   }
+  },
+  "node/4636338081": {
+   "name": "Alpha's Shawarma",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/alphas_shawarma"
+   }
+  },
+  "node/4846277121": {
+   "name": "Louie Coffee",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/louiecoffeeshop",
+    "instagram": "https://www.instagram.com/louiecoffeeshop/",
+    "x": "https://twitter.com/Louiecoffeeshop"
+   }
+  },
+  "node/4919962390": {
+   "name": "The Dock Ellis",
+   "deals": [],
+   "socials": {
+    "x": "https://twitter.com/TheDockEllis",
+    "facebook": "https://www.facebook.com/thedockellis",
+    "instagram": "https://www.instagram.com/thedockellis/"
+   }
+  },
+  "node/4919963779": {
+   "name": "Jimmy's Coffee",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/jimmys_coffee/"
+   }
+  },
+  "node/5255134746": {
+   "name": "Frankie's Diner",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/frankiesdiner_queenwest/"
+   }
+  },
+  "node/5272994724": {
+   "name": "Pho Tien Thanh",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/photienthanhto/",
+    "facebook": "https://www.facebook.com/profile.php"
+   }
+  },
+  "node/5278931424": {
+   "name": "Golden Turtle",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/Pho-Rua-Vang-Golden-Turtle-Restaurant-192115654236042/",
+    "instagram": "https://www.instagram.com/p/B_vTa5dhG_p/"
+   }
+  },
+  "node/5380694564": {
+   "name": "Banu",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/BanuToronto/",
+    "instagram": "https://www.instagram.com/banutoronto/",
+    "x": "https://twitter.com/Banutoronto"
+   }
+  },
+  "node/5448604821": {
+   "name": "Salt Wine Bar",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/saltwinebar/",
+    "x": "https://twitter.com/SALTwinebar/"
+   }
+  },
+  "node/5459454321": {
+   "name": "Bar Piquette",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/barpiquette/"
+   }
+  },
+  "node/5721127452": {
+   "name": "Snakes & Lattes",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/snakesandlattes/",
+    "facebook": "https://www.facebook.com/snakesandlattes"
+   }
+  },
+  "node/5721514621": {
+   "name": "La Cantina",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/lacantinadelpueblo/",
+    "facebook": "https://www.facebook.com/lacantinadelpueblo"
+   }
+  },
+  "node/5723568721": {
+   "name": "Old School",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/oldschoolyyz/",
+    "facebook": "https://www.facebook.com/OldSchoolyyz/"
+   }
+  },
+  "node/5723671021": {
+   "name": "Patois",
+   "deals": [],
+   "socials": {
+    "menu": "https://order.toasttab.com/egiftcards/patoistoronto",
+    "instagram": "https://www.instagram.com/hardostudios/"
+   }
+  },
+  "node/6181451919": {
+   "name": "Fix Coffee + Bikes",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/fixcoffeebikes/",
+    "instagram": "https://www.instagram.com/fixcoffeebikes/"
+   }
+  },
+  "node/6181451952": {
+   "name": "Dirty Laundry Bar",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/thedirtttylaundry/"
+   }
+  },
+  "node/6181451955": {
+   "name": "Nunu",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/Nunu-119303614801994/",
+    "instagram": "https://www.instagram.com/nunuethiopianfusion/"
+   }
+  },
+  "node/6182233586": {
+   "name": "Giulietta",
+   "deals": [],
+   "socials": {
+    "instagram": "https://instagram.com/giulietta972",
+    "facebook": "https://www.facebook.com/giulietta972/"
+   }
+  },
+  "node/6201102929": {
+   "name": "Jules Bistro",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/bistrojules/",
+    "x": "https://twitter.com/bistrojules",
+    "instagram": "https://www.instagram.com/julesbistro924/"
+   }
+  },
+  "node/6240358404": {
+   "name": "Nabe Hana",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/nabehana.to/"
+   }
+  },
+  "node/6240358407": {
+   "name": "Mamakas Taverna",
+   "deals": [],
+   "socials": {
+    "linktree": "https://linktr.ee/mamakastaverna",
+    "instagram": "https://www.instagram.com/mamakastaverna/",
+    "facebook": "https://www.facebook.com/mamakastaverna"
+   }
+  },
+  "node/752192420": {
+   "name": "Dreyfus",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/dreyfustoronto"
+   }
+  },
+  "node/752192433": {
+   "name": "Almond Butterfly",
+   "deals": [],
+   "socials": {
+    "menu": "https://almond-butterfly.square.site/s/order",
+    "instagram": "http://instagram.com/almondbutterflycafe",
+    "facebook": "https://www.facebook.com/almondbutterfly/"
+   }
+  },
+  "node/2806099855": {
+   "name": "FreePlay",
+   "deals": [
+    {
+     "title": "Happy Hour",
+     "priceText": null,
+     "description": "Weekday Happy Hour | Monday to Friday, 3 PM to 5 PM",
+     "category": "both",
+     "finePrint": null,
+     "confidence": 0.87,
+     "imageUrl": "https://freeplaytoronto.com/assets/img/blog/retro-games-retro-vibes-retro-prices.jpg",
+     "sourceUrl": "https://freeplaytoronto.com/#/",
+     "windows": [
+      {
+       "day": 1,
+       "start": 900,
+       "end": 1020
+      },
+      {
+       "day": 2,
+       "start": 900,
+       "end": 1020
+      },
+      {
+       "day": 3,
+       "start": 900,
+       "end": 1020
+      },
+      {
+       "day": 4,
+       "start": 900,
+       "end": 1020
+      },
+      {
+       "day": 5,
+       "start": 900,
+       "end": 1020
+      }
+     ]
+    }
+   ],
+   "socials": {
+    "instagram": "https://www.instagram.com/freeplaytoronto",
+    "facebook": "https://www.facebook.com/freeplaytoronto"
+   }
+  },
+  "node/4742515394": {
+   "name": "Otto's Berlin Döner",
+   "deals": [],
+   "socials": {
+    "facebook": "http://www.facebook.com/ottosdoner",
+    "instagram": "http://instagram.com/ottosdoner"
+   }
+  },
+  "node/5051870621": {
+   "name": "King's Café",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/kingscaferestaurantca"
+   }
+  },
+  "node/5054029022": {
+   "name": "Fusaro's Italian Kitchen",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/p/Cmudk8EuPMG/"
+   }
+  },
+  "node/5120625026": {
+   "name": "Comma",
+   "deals": [
+    {
+     "title": "Happy Hour",
+     "priceText": null,
+     "description": "Happy Hour 9PM-2AM",
+     "category": "both",
+     "finePrint": null,
+     "confidence": 0.75,
+     "imageUrl": "https://cdn.prod.website-files.com/65a5fe08e8b13697aa537421/6627e3372da78c7d5b1c528d_Comma%20-%20Modern%20Korean%20Restaurant%20%26%20Cocktail%20Bar.webp",
+     "sourceUrl": "https://www.commatoronto.com/",
+     "windows": [
+      {
+       "day": 0,
+       "start": 1260,
+       "end": 1560
+      },
+      {
+       "day": 1,
+       "start": 1260,
+       "end": 1560
+      },
+      {
+       "day": 2,
+       "start": 1260,
+       "end": 1560
+      },
+      {
+       "day": 3,
+       "start": 1260,
+       "end": 1560
+      },
+      {
+       "day": 4,
+       "start": 1260,
+       "end": 1560
+      },
+      {
+       "day": 5,
+       "start": 1260,
+       "end": 1560
+      },
+      {
+       "day": 6,
+       "start": 1260,
+       "end": 1560
+      }
+     ]
+    }
+   ],
+   "socials": {
+    "instagram": "https://www.instagram.com/commatoronto"
+   }
+  },
+  "node/5276543923": {
+   "name": "Maker Pizza",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/makerpizza/",
+    "x": "https://twitter.com/makerpizza"
+   }
+  },
+  "node/5294931924": {
+   "name": "Bovine Sex Club",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/bovinesexclub",
+    "instagram": "https://www.instagram.com/bovinesexclub/"
+   }
+  },
+  "node/5366324122": {
+   "name": "Manic Coffee",
+   "deals": [],
+   "socials": {
+    "instagram": "https://instagram.com/maniccoffee/",
+    "x": "https://twitter.com/maniccoffee",
+    "facebook": "https://www.facebook.com/maniccoffee/"
+   }
+  },
+  "node/5401779121": {
+   "name": "Eative Film Cafe",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/100315798451772",
+    "instagram": "https://www.instagram.com/filmcafe.kensington"
+   }
+  },
+  "node/5431559423": {
+   "name": "Little Jerry",
+   "deals": [],
+   "socials": {
+    "x": "https://twitter.com/littlejerryTO",
+    "facebook": "https://facebook.com/thelittlejerry",
+    "instagram": "https://www.instagram.com/littlejerryto/"
+   }
+  },
+  "node/5448317525": {
+   "name": "Jimmy's Coffee",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/jimmys_coffee/"
+   }
+  },
+  "node/5462455521": {
+   "name": "Pokito",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/pokito.toronto",
+    "facebook": "https://www.facebook.com/pokito.toronto"
+   }
+  },
+  "node/276474692": {
+   "name": "Mofer Coffee Front St",
+   "deals": [],
+   "socials": {
+    "facebook": "https://facebook.com/mofercoffee",
+    "x": "https://twitter.com/mofercoffee",
+    "instagram": "http://instagram.com/mofercoffee"
+   }
+  },
+  "node/281663297": {
+   "name": "House of McGrath",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/McGrathBeer/",
+    "instagram": "https://www.instagram.com/houseofmcgrath"
+   }
+  },
+  "node/292779325": {
+   "name": "Fran's Restaurant",
+   "deals": [],
+   "socials": {
+    "instagram": "http://www.instagram.com/robinwatersphoto",
+    "x": "https://twitter.com/fransrestaurant",
+    "facebook": "https://www.facebook.com/fransrestaurant/"
+   }
+  },
+  "node/380041239": {
+   "name": "Au Pain Doré Bakery",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/aupaindorecafe/",
+    "instagram": "https://www.instagram.com/aupaindorecafe/"
+   }
+  },
+  "node/380041580": {
+   "name": "CC Lounge and Whiskey Bar",
+   "deals": [],
+   "socials": {
+    "instagram": "http://instagram.com/cconfront",
+    "facebook": "http://facebook.com/cconfront/"
+   }
+  },
+  "node/399440803": {
+   "name": "Milestones",
+   "deals": [
+    {
+     "title": "Happy Hour",
+     "priceText": null,
+     "description": "we’ve put together the industies best happy hour menu… available every day 3-6 or 9 -close *some locations may vary",
+     "category": "both",
+     "finePrint": null,
+     "confidence": 0.45,
+     "imageUrl": "https://milestonesrestaurants.com/wp-content/uploads/2026/05/MILESTONES_WEBSITE_PRIVATE-EVENTS_1280x1920-1.jpg",
+     "sourceUrl": "https://milestonesrestaurants.com/",
+     "windows": [
+      {
+       "day": 0,
+       "start": 900,
+       "end": 1080
+      },
+      {
+       "day": 1,
+       "start": 900,
+       "end": 1080
+      },
+      {
+       "day": 2,
+       "start": 900,
+       "end": 1080
+      },
+      {
+       "day": 3,
+       "start": 900,
+       "end": 1080
+      },
+      {
+       "day": 4,
+       "start": 900,
+       "end": 1080
+      },
+      {
+       "day": 5,
+       "start": 900,
+       "end": 1080
+      },
+      {
+       "day": 6,
+       "start": 900,
+       "end": 1080
+      }
+     ]
+    }
+   ],
+   "socials": {
+    "instagram": "https://www.instagram.com/milestonesrestaurants/",
+    "x": "https://x.com/MilestonesCa",
+    "facebook": "https://www.facebook.com/milestonesrestaurants"
+   }
+  },
+  "node/412330678": {
+   "name": "Ki",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/kijapanese/",
+    "x": "https://twitter.com/kijapanese"
+   }
+  },
+  "node/412345283": {
+   "name": "Hothouse Restaurant & Bar",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/hothouserestaurant/",
+    "facebook": "https://www.facebook.com/hothouserestaurant/",
+    "x": "https://x.com/HotHouseTO"
+   }
+  },
+  "node/412345961": {
+   "name": "The Berczy Tavern",
+   "deals": [
+    {
+     "title": "$2 shrimp cocktail special",
+     "priceText": "$2 shrimp cocktail",
+     "description": "Prime rib, half price select bottles of wine, half-price Fridge Door cocktails, and $2 shrimp cocktail — every Sunday from 4:30pm until close.",
+     "category": "drink",
+     "finePrint": null,
+     "confidence": 0.47,
+     "imageUrl": "https://www.theberczy.com/images/og-default.jpg",
+     "sourceUrl": "https://www.theberczy.com/",
+     "windows": [
+      {
+       "day": 0,
+       "start": 990,
+       "end": 1560
+      }
+     ]
+    },
+    {
+     "title": "Happy Hour",
+     "priceText": null,
+     "description": "Happy Hour Toronto | 2:30 to 5:30pm | The Berczy Tavern",
+     "category": "both",
+     "finePrint": null,
+     "confidence": 0.75,
+     "imageUrl": "https://www.theberczy.com/images/og-default.jpg",
+     "sourceUrl": "https://www.theberczy.com/",
+     "windows": [
+      {
+       "day": 0,
+       "start": 870,
+       "end": 1050
+      },
+      {
+       "day": 1,
+       "start": 870,
+       "end": 1050
+      },
+      {
+       "day": 2,
+       "start": 870,
+       "end": 1050
+      },
+      {
+       "day": 3,
+       "start": 870,
+       "end": 1050
+      },
+      {
+       "day": 4,
+       "start": 870,
+       "end": 1050
+      },
+      {
+       "day": 5,
+       "start": 870,
+       "end": 1050
+      },
+      {
+       "day": 6,
+       "start": 870,
+       "end": 1050
+      }
+     ]
+    }
+   ],
+   "socials": {
+    "instagram": "https://www.instagram.com/theberczy",
+    "facebook": "https://www.facebook.com/theberczytavern/"
+   }
+  },
+  "node/412398380": {
+   "name": "Philthy Philly's",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/philthyphillys/",
+    "x": "https://twitter.com/philthyphillys/",
+    "instagram": "https://www.instagram.com/philthyphillys/"
+   }
+  },
+  "node/491912606": {
+   "name": "Aroma Espresso Bar",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/aromacanada/",
+    "facebook": "https://www.facebook.com/AromaCanada"
+   }
+  },
+  "node/703690694": {
+   "name": "The Chef's House",
+   "deals": [],
+   "socials": {
+    "x": "https://twitter.com/thechefshouse",
+    "instagram": "http://www.instagram.com/thechefshouse/"
+   }
+  },
+  "node/913626918": {
+   "name": "C'est What?",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/cestwhatto/events",
+    "instagram": "http://www.instagram.com/cestwhatto"
+   }
+  },
+  "node/1113717966": {
+   "name": "Hana Don",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/hanadon.official",
+    "instagram": "https://www.instagram.com/hanadon.official/"
+   }
+  },
+  "node/1113718580": {
+   "name": "You Don Ya",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/youdonya/"
+   }
+  },
+  "node/1157113413": {
+   "name": "Alforat Iraqi Street Food",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/alforat.ca/",
+    "facebook": "https://www.facebook.com/alforattoronto/"
+   }
+  },
+  "node/1219628991": {
+   "name": "Bapbo Korean Cuisine",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/bapbo.toronto/"
+   }
+  },
+  "node/1240464097": {
+   "name": "The Sultan's Tent",
+   "deals": [
+    {
+     "title": "Happy Hour",
+     "priceText": "$2 off",
+     "description": "Happy hour weekdays 4–6pm — select pints $2 off",
+     "category": "drink",
+     "finePrint": null,
+     "confidence": 0.87,
+     "imageUrl": "https://images.unsplash.com/photo-1572116469696-31de0f17cc34?auto=format&fit=crop&w=1200&q=80",
+     "sourceUrl": "https://www.thesultanstent.com/",
+     "windows": [
+      {
+       "day": 1,
+       "start": 960,
+       "end": 1080
+      },
+      {
+       "day": 2,
+       "start": 960,
+       "end": 1080
+      },
+      {
+       "day": 3,
+       "start": 960,
+       "end": 1080
+      },
+      {
+       "day": 4,
+       "start": 960,
+       "end": 1080
+      },
+      {
+       "day": 5,
+       "start": 960,
+       "end": 1080
+      }
+     ]
+    }
+   ]
+  },
+  "node/1279881646": {
+   "name": "Beer Bistro",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/Beerbistro",
+    "instagram": "https://www.instagram.com/beerbistrotoronto/"
+   }
+  },
+  "node/1288945240": {
+   "name": "The Keg",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/thekegsteakhouse",
+    "facebook": "https://www.facebook.com/thekegsteakhouseandbar",
+    "x": "https://twitter.com/thekeg"
+   }
+  },
+  "node/1358383847": {
+   "name": "Swaagat",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/swaagat_toronto"
+   }
+  },
+  "node/2052131145": {
+   "name": "Tim Hortons",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/TimHortons/",
+    "facebook": "http://facebook.com/TimHortons/",
+    "x": "https://twitter.com/timhortons/"
+   }
+  },
+  "node/2962677702": {
+   "name": "iQ Food Co.",
+   "deals": [],
+   "socials": {
+    "linktree": "https://linktr.ee/iqfoodco",
+    "instagram": "https://www.instagram.com/iqfoodco/"
+   }
+  },
+  "node/3101299929": {
+   "name": "SOCO Kitchen + Bar",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/socokitchenbar/"
+   }
+  },
+  "node/4907912001": {
+   "name": "Broadview Diner",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/broadviewdiner",
+    "instagram": "https://www.instagram.com/broadviewdiner/"
+   }
+  },
+  "node/4922951501": {
+   "name": "Off the Hook",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/offthehookfishbar/",
+    "facebook": "https://www.facebook.com/oth749/"
+   }
+  },
+  "node/5437889821": {
+   "name": "Menali",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/MenaliRestaurant/",
+    "instagram": "https://www.instagram.com/menalirestaurant/"
+   }
+  },
+  "node/5467605638": {
+   "name": "Douce France",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/DouceFranceTO",
+    "instagram": "https://www.instagram.com/douce.france/"
+   }
+  },
+  "node/6873597400": {
+   "name": "Herby",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/herbyrestaurant",
+    "facebook": "https://www.facebook.com/herbyrestaurant/"
+   }
+  },
+  "node/6920879988": {
+   "name": "Athens Restaurant",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/athensrestaurantdanforth",
+    "facebook": "https://www.facebook.com/121147344594717"
+   }
+  },
+  "node/7062381028": {
+   "name": "Riverdale Perk Cafe",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/riverdaleperkcafe/",
+    "instagram": "https://www.instagram.com/riverdaleperkcafe/"
+   }
+  },
+  "node/9105144424": {
+   "name": "Steady's Jamaican Home Cooking",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/WHC.CA",
+    "x": "https://twitter.com/webhostcanada",
+    "instagram": "https://www.instagram.com/whc.ca"
+   }
+  },
+  "node/9105144425": {
+   "name": "Hanamaru Market and Bento",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/hanamaru.pape"
+   }
+  },
+  "node/10155708532": {
+   "name": "Demetres",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/demetres/",
+    "facebook": "https://www.facebook.com/CaffeDemetre/"
+   }
+  },
+  "node/10159822796": {
+   "name": "Wanas Shawarma",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/p/Wanas-Shawarma-61552387923532/",
+    "instagram": "https://www.instagram.com/wanas_shawarma/"
+   }
+  },
+  "node/10815499795": {
+   "name": "Sinaloa Factory",
+   "deals": [],
+   "socials": {
+    "facebook": "http://www.facebook.com/sinaloafactory",
+    "instagram": "http://www.instagram.com/sinaloafactory",
+    "x": "http://www.twitter.com/sinaloafactory"
+   }
+  },
+  "node/10885293440": {
+   "name": "Papyrus",
+   "deals": [],
+   "socials": {
+    "x": "https://twitter.com/papyrus_toronto",
+    "facebook": "https://www.facebook.com/papyrusfood/",
+    "instagram": "https://www.instagram.com/papyrus_toronto/"
+   }
+  },
+  "node/10920466485": {
+   "name": "Casa Manila",
+   "deals": [],
+   "socials": {
+    "menu": "https://order.toasttab.com/online/casa-manila-danforth-508-danforth-ave",
+    "instagram": "https://instagram.com/casamanilaca",
+    "facebook": "https://facebook.com/casamanilarestaurant",
+    "x": "https://twitter.com/CasamanilaCa"
+   }
+  },
+  "node/10920466487": {
+   "name": "The Friendly Greek",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/thefriendlygreek",
+    "instagram": "https://www.instagram.com/friendlygreekdanforth/"
+   }
+  },
+  "node/11142519588": {
+   "name": "Sugar Kane",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/sugarkanerestaurant/",
+    "facebook": "https://www.facebook.com/SugarKanerestaurant/",
+    "x": "https://twitter.com/SugarkaneTO"
+   }
+  },
+  "node/11663320718": {
+   "name": "SUPERNOVA Coffee",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/supernova_coffee"
+   }
+  },
+  "node/13016349410": {
+   "name": "Mocha Mocha",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/mochamochatoronto",
+    "facebook": "https://www.facebook.com/mochamochacafe/"
+   }
+  },
+  "node/13021796663": {
+   "name": "La Diperie",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/LaDiperieUS/",
+    "facebook": "https://www.facebook.com/LaDiperieUS",
+    "x": "https://twitter.com/LaDiperieUSA"
+   }
+  },
+  "node/13025820697": {
+   "name": "Zed*80",
+   "deals": [],
+   "socials": {
+    "instagram": "http://instagram.com/zedeighty",
+    "facebook": "http://www.facebook.com/zedeighty"
+   }
+  },
+  "node/13850695727": {
+   "name": "Pho Challenge",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/phochallenge/"
+   }
+  },
+  "node/13953080601": {
+   "name": "Mezes",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/mezesdanforth/",
+    "facebook": "https://www.facebook.com/MezesRestaurant/community/"
+   }
+  },
+  "node/4425245677": {
+   "name": "School",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/p/DgFr1YOJVlb/"
+   }
+  },
+  "node/5794366150": {
+   "name": "Rhino",
+   "deals": [
+    {
+     "title": "Happy Hour",
+     "priceText": null,
+     "description": "Happy Hour: Monday-Friday 3-6 PM",
+     "category": "both",
+     "finePrint": null,
+     "confidence": 0.87,
+     "imageUrl": "https://images.squarespace-cdn.com/content/v1/5a6e578e2278e7566cb881c7/c14aa50e-fead-4f24-afa9-4a63dba1b83a/rhino-exterior+%281%29.jpg",
+     "sourceUrl": "https://www.therhino.ca/",
+     "windows": [
+      {
+       "day": 1,
+       "start": 900,
+       "end": 1080
+      },
+      {
+       "day": 2,
+       "start": 900,
+       "end": 1080
+      },
+      {
+       "day": 3,
+       "start": 900,
+       "end": 1080
+      },
+      {
+       "day": 4,
+       "start": 900,
+       "end": 1080
+      },
+      {
+       "day": 5,
+       "start": 900,
+       "end": 1080
+      }
+     ]
+    }
+   ],
+   "socials": {
+    "facebook": "https://www.facebook.com/RhinoBarToronto/",
+    "instagram": "https://www.instagram.com/rhinobartoronto/"
+   }
+  },
+  "node/6240358408": {
+   "name": "Bar Koukla",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/90oddseoul"
+   }
+  },
+  "node/6240358418": {
+   "name": "Central",
+   "deals": [
+    {
+     "title": "Happy Hour",
+     "priceText": null,
+     "description": "Happy Hour Daily from 2pm-5pm + 9pm-close",
+     "category": "both",
+     "finePrint": null,
+     "confidence": 0.67,
+     "imageUrl": "https://images.squarespace-cdn.com/content/v1/61bbefc477d8c050a7f13059/3a897aaf-5d46-4304-888f-fd3ff7aee450/Central_C_Ylw.png",
+     "sourceUrl": "https://centralrestaurants.ca/locations/toronto-ossington",
+     "windows": [
+      {
+       "day": 0,
+       "start": 840,
+       "end": 1020
+      },
+      {
+       "day": 1,
+       "start": 840,
+       "end": 1020
+      },
+      {
+       "day": 2,
+       "start": 840,
+       "end": 1020
+      },
+      {
+       "day": 3,
+       "start": 840,
+       "end": 1020
+      },
+      {
+       "day": 4,
+       "start": 840,
+       "end": 1020
+      },
+      {
+       "day": 5,
+       "start": 840,
+       "end": 1020
+      },
+      {
+       "day": 6,
+       "start": 840,
+       "end": 1020
+      },
+      {
+       "day": 0,
+       "start": 1260,
+       "end": 1560
+      },
+      {
+       "day": 1,
+       "start": 1260,
+       "end": 1560
+      },
+      {
+       "day": 2,
+       "start": 1260,
+       "end": 1560
+      },
+      {
+       "day": 3,
+       "start": 1260,
+       "end": 1560
+      },
+      {
+       "day": 4,
+       "start": 1260,
+       "end": 1560
+      },
+      {
+       "day": 5,
+       "start": 1260,
+       "end": 1560
+      },
+      {
+       "day": 6,
+       "start": 1260,
+       "end": 1560
+      }
+     ]
+    }
+   ],
+   "socials": {
+    "facebook": "https://www.facebook.com/centraltaps",
+    "instagram": "https://www.instagram.com/central.restaurants"
+   }
+  },
+  "node/6240360534": {
+   "name": "The Lunch Lady of Saigon",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/thelunchladymanila",
+    "facebook": "https://www.facebook.com/thelunchladymanila"
+   }
+  },
+  "node/6240360538": {
+   "name": "Don't Tell",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/donttell.toronto"
+   }
+  },
+  "node/6495425619": {
+   "name": "Danu Social House",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/danusocialhouse/"
+   }
+  },
+  "node/12050334893": {
+   "name": "Chiang Mai Thai Kitchen & Bar",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/ChiangMai.Thai.Bar/",
+    "instagram": "https://www.instagram.com/chiangmaito/"
+   }
+  },
+  "node/12113429601": {
+   "name": "Liberty Soho",
+   "deals": [],
+   "socials": {
+    "instagram": "https://instagram.com/libertysoho"
+   }
+  },
+  "node/13646514701": {
+   "name": "Ton Ton Matcha",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/tonton.matcha.coffee"
+   }
+  },
+  "node/13915723237": {
+   "name": "Aloette Go",
+   "deals": [],
+   "socials": {
+    "menu": "https://order.toasttab.com/egiftcards/aloette-go-liberty-village-171-east-liberty-street",
+    "facebook": "https://www.facebook.com/profile.php",
+    "instagram": "https://www.instagram.com/aloettego/"
+   }
+  },
+  "node/14000002801": {
+   "name": "Soos",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/p/C8Z9AV7OlXJ/"
+   }
+  },
+  "node/14000223002": {
+   "name": "Small Talk",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/smalltalkjazz/"
+   }
+  },
+  "node/14057041601": {
+   "name": "Prime Seafood Palace",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/primeseafoodpalace/"
+   }
+  },
+  "node/14112280701": {
+   "name": "CAFE GIGI",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/cafe__gigi/"
+   }
+  },
+  "node/14391956106": {
+   "name": "156 OneFiveSix",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/onefivesix_156/"
+   }
+  },
+  "node/14462101301": {
+   "name": "Shiroshi",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/shiroshicanada",
+    "facebook": "https://www.facebook.com/shiroshisushicanada"
+   }
+  },
+  "way/261804355": {
+   "name": "Pennies",
+   "deals": [
+    {
+     "title": "Happy Hour",
+     "priceText": "$3",
+     "description": "🙂$3 Happy Hours Mon - Fri 3 - 5pm 🌭$1 Dollar Dogs Thu - Sat Midnight - 2am",
+     "category": "both",
+     "finePrint": null,
+     "confidence": 0.67,
+     "imageUrl": "https://pennies.bar/cdn/shop/files/fa65bc0eff15a67b36e88d00fa860351_500x.jpg?v=1613517939",
+     "sourceUrl": "https://pennies.bar/",
+     "windows": [
+      {
+       "day": 1,
+       "start": 900,
+       "end": 1020
+      },
+      {
+       "day": 2,
+       "start": 900,
+       "end": 1020
+      },
+      {
+       "day": 3,
+       "start": 900,
+       "end": 1020
+      },
+      {
+       "day": 4,
+       "start": 900,
+       "end": 1020
+      },
+      {
+       "day": 5,
+       "start": 900,
+       "end": 1020
+      },
+      {
+       "day": 6,
+       "start": 900,
+       "end": 1020
+      },
+      {
+       "day": 1,
+       "start": 0,
+       "end": 120
+      },
+      {
+       "day": 2,
+       "start": 0,
+       "end": 120
+      },
+      {
+       "day": 3,
+       "start": 0,
+       "end": 120
+      },
+      {
+       "day": 4,
+       "start": 0,
+       "end": 120
+      },
+      {
+       "day": 5,
+       "start": 0,
+       "end": 120
+      },
+      {
+       "day": 6,
+       "start": 0,
+       "end": 120
+      }
+     ]
+    }
+   ],
+   "socials": {
+    "instagram": "https://www.instagram.com/pennies.bar/",
+    "facebook": "https://www.facebook.com/Pennies.Bar/"
+   }
+  },
+  "way/747849234": {
+   "name": "Bellwoods Brewery",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/BellwoodsBrewery",
+    "instagram": "https://www.instagram.com/bellwoodsbeer/"
+   }
+  },
+  "node/380040031": {
+   "name": "The Black Canary Espresso Bar",
+   "deals": [],
+   "socials": {
+    "facebook": "http://www.facebook.com/blackcanarycafe/",
+    "instagram": "https://www.instagram.com/blackcanarycoffee/"
+   }
+  },
+  "node/475881505": {
+   "name": "Balzac's Coffee",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/balzacscoffee/",
+    "instagram": "https://www.instagram.com/balzacscoffee/"
+   }
+  },
+  "node/1871493820": {
+   "name": "IRENE Restaurant",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/irene.toronto/"
+   }
+  },
+  "node/3297272223": {
+   "name": "Rooster Coffee House",
+   "deals": [],
+   "socials": {
+    "x": "https://twitter.com/Roostercoffee",
+    "facebook": "https://www.facebook.com/RoosterCoffeeHouse",
+    "instagram": "https://www.instagram.com/roostercoffee/"
+   }
+  },
+  "node/3338988879": {
+   "name": "Cluny Bistro & Boulangerie",
+   "deals": [],
+   "socials": {
+    "x": "https://twitter.com/clunydistillery",
+    "facebook": "https://facebook.com/clunydistillery",
+    "instagram": "https://www.instagram.com/clunydistillery"
+   }
+  },
+  "node/3338988889": {
+   "name": "Old Flame Brewing Company",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/OldFlameBrewery/",
+    "x": "https://twitter.com/oldflamebrewery",
+    "instagram": "https://www.instagram.com/oldflamebrewery/"
+   }
+  },
+  "node/3590074839": {
+   "name": "Los Gyros",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/LosGyrosTacos/",
+    "instagram": "https://www.instagram.com/losgyrosm/"
+   }
+  },
+  "node/3609666368": {
+   "name": "il ponte",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/ilponte.to/",
+    "facebook": "https://www.facebook.com/IlPonteCucinaItaliana/"
+   }
+  },
+  "node/5572377723": {
+   "name": "Pure Spirits",
+   "deals": [],
+   "socials": {
+    "x": "https://twitter.com/spiritspure",
+    "facebook": "https://www.facebook.com/SpiritsPure/",
+    "instagram": "https://www.instagram.com/spiritspure/"
+   }
+  },
+  "node/6546010579": {
+   "name": "Bar Ardo",
+   "deals": [],
+   "socials": {
+    "menu": "https://order.toasttab.com/egiftcards/bar-ardo-169-king-st-e",
+    "instagram": "https://instagram.com/bar.ardo"
+   }
+  },
+  "node/9813426598": {
+   "name": "Figs Breakfast & Lunch",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/figs.toronto/",
+    "facebook": "https://www.facebook.com/Figs-Breakfast-Lunch-153263874728894/"
+   }
+  },
+  "node/12234894600": {
+   "name": "Bad Egg",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/boldbitesco",
+    "instagram": "https://www.instagram.com/boldbitesco.official/"
+   }
+  },
+  "node/12312133264": {
+   "name": "Buvette Pacey",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/buvette_paceyto/"
+   }
+  },
+  "node/13040383430": {
+   "name": "Habibz Corner",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/Showtimebistro/",
+    "instagram": "https://instagram.com/habibzcorner"
+   }
+  },
+  "node/13141044938": {
+   "name": "Dejavu",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/dejavutoronto/",
+    "x": "https://www.twitter.com/dejavutoronto"
+   }
+  },
+  "node/13180448812": {
+   "name": "Kibo Sushi",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/kibosushi_official/"
+   }
+  },
+  "node/13207844983": {
+   "name": "Impact Kitchen",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/impactkitchento/",
+    "instagram": "https://www.instagram.com/impactkitchen"
+   }
+  },
+  "node/13846739907": {
+   "name": "Dipped Donuts",
+   "deals": [],
+   "socials": {
+    "x": "https://x.com/DippedDonuts",
+    "facebook": "https://www.facebook.com/dippeddonutsinc",
+    "instagram": "https://www.instagram.com/dippeddonutsinc"
+   }
+  },
+  "node/13878898640": {
+   "name": "Gusto 501",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/gusto501"
+   }
+  },
+  "node/14378522401": {
+   "name": "Skoom Coffee",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/skoomcoffee"
+   }
+  },
+  "way/43811594": {
+   "name": "The Keating Channel Pub & Grill",
+   "deals": [
+    {
+     "title": "Specials",
+     "priceText": null,
+     "description": "Weekend Certified Angus Beef ® “Prime Rib” Special – Featuring Either a 8-10-12oz Prime Rib With Mashed Potatoes, Steamed Veggies & Yorkshire Pudding",
+     "category": "both",
+     "finePrint": null,
+     "confidence": 0.65,
+     "imageUrl": "https://www.keatingchannelpub.com/wp-content/uploads/elementor/thumbs/home-food-qnvgddtbwynbat6xgvb0ch0a8hiyhqwia4fo0tq9xs.webp",
+     "sourceUrl": "https://www.keatingchannelpub.com/",
+     "windows": [
+      {
+       "day": 0,
+       "start": 1200,
+       "end": 1320
+      },
+      {
+       "day": 6,
+       "start": 1200,
+       "end": 1320
+      }
+     ]
+    }
+   ],
+   "socials": {
+    "facebook": "https://www.facebook.com/TheKeatingPub/",
+    "instagram": "https://www.instagram.com/thekeatingpub/"
+   }
+  },
+  "way/289264087": {
+   "name": "Cherry Street Bar-B-Que",
+   "deals": [],
+   "socials": {
+    "facebook": "http://www.facebook.com/cherrystbbq",
+    "instagram": "http://instagram.com/cherrystbbq"
+   }
+  },
+  "node/251241566": {
+   "name": "The Commoner",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/TheCommonerRestaurantandBar",
+    "instagram": "https://www.instagram.com/thecommonerrestaurant/"
+   }
+  },
+  "node/470069870": {
+   "name": "Fantail",
+   "deals": [],
+   "socials": {
+    "facebook": "https://facebook.com/fantailbakerycafe",
+    "instagram": "http://instagram.com/fantail_bakery_cafe"
+   }
+  },
+  "node/518259998": {
+   "name": "Cherry Bomb",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/p/CuUPxZ2uPAX/"
+   }
+  },
+  "node/1370481302": {
+   "name": "Blue Bird Bar",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/thebluebirdto/",
+    "facebook": "http://facebook.com/thebluebirdTO/"
+   }
+  },
+  "node/2558777109": {
+   "name": "Bairrada Churrasqueira Grillhouse Express",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/bairradachurrasqueira/",
+    "facebook": "https://www.facebook.com/bairradachurrasqueira"
+   }
+  },
+  "node/3423130204": {
+   "name": "Barque Smokehouse",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/barquebbq",
+    "instagram": "https://www.instagram.com/barquebbq/",
+    "x": "https://twitter.com/barquebbq"
+   }
+  },
+  "node/3423134779": {
+   "name": "Pizzeria Defina",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/pizzeriadefina",
+    "facebook": "https://www.facebook.com/PizzeriaDefina",
+    "x": "https://x.com/Pizzeria_Defina"
+   }
+  },
+  "node/4610699781": {
+   "name": "Ali's West Indian Roti Shop",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/alisrotitoronto/"
+   }
+  },
+  "node/5476234421": {
+   "name": "Village Juicery",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/villagejuicery/",
+    "instagram": "https://www.instagram.com/villagejuicery"
+   }
+  },
+  "node/5478254822": {
+   "name": "Loons Restaurant & Pub",
+   "deals": [],
+   "socials": {
+    "x": "https://twitter.com/LoonsPub",
+    "instagram": "https://www.instagram.com/loonspub/"
+   }
+  },
+  "node/5508547221": {
+   "name": "Arbequina",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/profile.php",
+    "instagram": "https://www.instagram.com/arbequina_restaurant/"
+   }
+  },
+  "node/5508719321": {
+   "name": "The Ace",
+   "deals": [],
+   "socials": {
+    "linktree": "https://linktr.ee/theacetoronto",
+    "instagram": "https://www.instagram.com/theacetoronto/"
+   }
+  },
+  "node/5508762321": {
+   "name": "Gabby's",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/GabbysToronto",
+    "instagram": "https://www.instagram.com/gabbysrestaurant/"
+   }
+  },
+  "node/6343694677": {
+   "name": "Terroni Sterling",
+   "deals": [],
+   "socials": {
+    "menu": "https://order.toasttab.com/egiftcards/terroni-sud-forno-produzione-e-spaccio-retail-22-sackville-street",
+    "facebook": "https://www.facebook.com/TerroniTO/",
+    "instagram": "https://www.instagram.com/terroni.to/",
+    "x": "https://twitter.com/terronito"
+   }
+  },
+  "node/6820739730": {
+   "name": "Antler Kitchen & Bar",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/AntlerKitchenBar/",
+    "instagram": "https://www.instagram.com/antlerkitchenbar/",
+    "x": "https://twitter.com/antlerkitchen"
+   }
+  },
+  "node/6848957024": {
+   "name": "Black Cat Espresso Bar",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/blackcatespressobar"
+   }
+  },
+  "node/7139749912": {
+   "name": "Ethica coffee roasters",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/ethicaroasters/"
+   }
+  },
+  "node/12356156634": {
+   "name": "Sake Sushi",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/sakesushi_toronto/"
+   }
+  },
+  "node/14255361373": {
+   "name": "Davang Luna",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/davangluna/"
+   }
+  },
+  "way/440271842": {
+   "name": "Bandit Brewery",
+   "deals": [],
+   "socials": {
+    "facebook": "http://www.facebook.com/banditbrewery",
+    "instagram": "https://www.instagram.com/bandit_brewery/"
+   }
+  },
+  "node/515553262": {
+   "name": "UB Social",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/ubsocial/",
+    "facebook": "https://www.facebook.com/UBSocial"
+   }
+  },
+  "node/2081154459": {
+   "name": "Spuntini Street Eats",
+   "deals": [],
+   "socials": {
+    "instagram": "http://instagram.com/spuntini.streeteats"
+   }
+  },
+  "node/2571785122": {
+   "name": "Halibut House",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/Halibuthousefishandchips/",
+    "instagram": "https://www.instagram.com/halibuthousefishandchips"
+   }
+  },
+  "node/2819797454": {
+   "name": "Lokum Eats",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/p/ChuZeiAuhci/",
+    "facebook": "https://www.facebook.com/lokumeats"
+   }
+  },
+  "node/5054381523": {
+   "name": "Playa Cabana Cantina",
+   "deals": [
+    {
+     "title": "Happy Hour",
+     "priceText": null,
+     "description": "Please visit us for Happy Hour 2-5pm every day that we are open",
+     "category": "both",
+     "finePrint": null,
+     "confidence": 0.87,
+     "imageUrl": "http://www.playacabana.ca/images/assets/menu.png",
+     "sourceUrl": "http://www.playacabana.ca/cantina/",
+     "windows": [
+      {
+       "day": 0,
+       "start": 840,
+       "end": 1020
+      },
+      {
+       "day": 1,
+       "start": 840,
+       "end": 1020
+      },
+      {
+       "day": 2,
+       "start": 840,
+       "end": 1020
+      },
+      {
+       "day": 3,
+       "start": 840,
+       "end": 1020
+      },
+      {
+       "day": 4,
+       "start": 840,
+       "end": 1020
+      },
+      {
+       "day": 5,
+       "start": 840,
+       "end": 1020
+      },
+      {
+       "day": 6,
+       "start": 840,
+       "end": 1020
+      }
+     ]
+    }
+   ]
+  },
+  "node/5184936111": {
+   "name": "Bairrada Churrasqueira",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/bairradachurrasqueira/",
+    "facebook": "https://www.facebook.com/bairradachurrasqueira"
+   }
+  },
+  "node/5443462221": {
+   "name": "Wallace Espresso",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/wallaceespresso/",
+    "facebook": "https://www.facebook.com/WallaceEspresso/",
+    "x": "https://twitter.com/Squarespace"
+   }
+  },
+  "node/6491253882": {
+   "name": "Dirty Food Eatery",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/DirtyFoodTO",
+    "instagram": "https://www.instagram.com/dirtyfoodto/"
+   }
+  },
+  "node/6491503965": {
+   "name": "Momotaro Sushi",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/Momotaro-Sushi-Toronto-100328729375870",
+    "instagram": "https://www.instagram.com/momotarosushitoronto/"
+   }
+  },
+  "node/6765141941": {
+   "name": "Ondak",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/torontojunction/",
+    "facebook": "https://www.facebook.com/TorontoJunction",
+    "x": "https://twitter.com/TorontoJunction"
+   }
+  },
+  "node/7178328455": {
+   "name": "Bevi Birra",
+   "deals": [],
+   "socials": {
+    "instagram": "https://www.instagram.com/bevibirra.ca/"
+   }
+  },
+  "node/9441154267": {
+   "name": "Botham's",
+   "deals": [],
+   "socials": {
+    "x": "https://twitter.com/home"
+   }
+  },
+  "node/9960687234": {
+   "name": "See-Scape",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/SeeScapeToronto/",
+    "instagram": "https://www.instagram.com/Seescapeto/",
+    "x": "https://twitter.com/see_scape"
+   }
+  },
+  "node/12412246446": {
+   "name": "Mangiare Italian Family Dining",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/mangiareitalianrestaurant/",
+    "instagram": "https://www.instagram.com/mangiare.to/",
+    "x": "https://x.com/boom_breakfast"
+   }
+  },
+  "node/12511373774": {
+   "name": "BOOM Breakfast & Co. Junction",
+   "deals": [],
+   "socials": {
+    "facebook": "https://www.facebook.com/BoomBreakfast/",
+    "instagram": "https://www.instagram.com/boom_breakfast/",
+    "x": "https://x.com/boom_breakfast"
+   }
+  },
+  "node/13719655461": {
+   "name": "Marry Me Mochi",
+   "deals": [],
+   "socials": {
+    "instagram": "http://www.instagram.com/marrymemochi",
+    "facebook": "http://www.facebook.com/marrymemochi"
+   }
+  }
+ }
+}
